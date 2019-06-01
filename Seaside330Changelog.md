@@ -34,7 +34,7 @@ See the [resolved issues for milestone 3.3](https://github.com/SeasideSt/Seaside
 # Breaking Changes #
 
 - Removed support for Pharo 1,2,3 and GemStone 2.4 (these were probably broken in 3.2 already)
-- When a session has expired no longer is `#expiredRegistryKey` being sent to the response generator. Instead `#handleDefault:` is not sent to the application. If you require the old behavior you should subclass `WAApplication` and override `#handleExpired` with the method below. See https://github.com/SeasideSt/Seaside/issues/916.
+- When a session has expired no longer is `#expiredRegistryKey` being sent to the response generator. Instead `#handleDefault:` is now sent to the application. If you require the old behavior you should subclass `WAApplication` and override `#handleExpired` with the method below. See https://github.com/SeasideSt/Seaside/issues/916.
 ```smalltalk
 handleExpired: aRequestContext
 	
