@@ -17,7 +17,7 @@ Here is a complete list of Metacello groups you can use, with a small descriptio
 * **Seaside-InternetExplorer**: Support for Internet Explorer-specific features
 * **Comet**: Polling-based updates (See http://book.seaside.st/book/web-20/comet)
 * **Filesystem**: Support for `WAFilelibrary` functionality on disk instead of via the image (i.e. `WAExternalFileLibrary`)
-* **ExternalFileUpload**: Support for large file uploads, off-loaded to Nginx (http://jbrichau.github.io/blog/large-file-upload-in-seaside)
+* **Seaside-ExternalFileUpload**: Support for large file uploads, off-loaded to Nginx (http://jbrichau.github.io/blog/large-file-upload-in-seaside)
 * **Gettext**: i18n solution for Seaside apps (https://www.gnu.org/software/gettext/)
 * **Development**: Development tools
 * **Slime**: Lint rules 
