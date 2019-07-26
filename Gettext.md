@@ -6,7 +6,9 @@
 # Getting Started #
 In a recent image, DoIt:
 
-  1. (! BaselineOfSeaside3) load: #('Gettext-Examples').
+```smalltalk
+BaselineOfSeaside3 load: #('Gettext-Examples').
+```
 
 # API #
 The easiest way to translate a string is using the `#translate:` message on the render canvas.
