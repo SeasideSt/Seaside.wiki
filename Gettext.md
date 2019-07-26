@@ -6,12 +6,7 @@
 # Getting Started #
 In a recent image, DoIt:
 
-  1. (! ConfigurationOfSeaside3 project version: #stable ) load: #('Seaside-Gettext-Core'  'Seaside-Gettext- Examples').
-
-Previously that was:
-  1. Load Gettext from http://www.squeaksource.com/PharoNonCorePackages
-  1. Load Seaside-Gettext-Core from http://www.squeaksource.com/Seaside30Addons
-  1. If you're on Pharo load Seaside-Pharo-Gettext-Core from http://www.squeaksource.com/Seaside30Addons. This is only needed to export the strings to translate.
+  1. (! BaselineOfSeaside3) load: #('Gettext-Examples').
 
 # API #
 The easiest way to translate a string is using the `#translate:` message on the render canvas.
