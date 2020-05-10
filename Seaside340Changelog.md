@@ -1,0 +1,1 @@
+See https://github.com/SeasideSt/Seaside/releases/tag/v3.4.0
