@@ -1,4 +1,5 @@
 Changelogs
+ * [[3.4.0]Seaside340Changelog]]
  * [[3.3.0|Seaside330Changelog]]
  * [[3.2.4|Seaside324Changelog]]
  * [[3.2.2|Seaside322Changelog]]
