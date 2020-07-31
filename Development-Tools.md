@@ -1,4 +1,4 @@
-_From [Seaside - A Multiple Control Flow Web Application Framework](http://www.iam.unibe.ch/~scg/Archive/Papers/Duca04eSeaside.pdf), Ducasse, Lienhard, Renggli_
+_From [Seaside - A Multiple Control Flow Web Application Framework](http://scg.unibe.ch/archive/papers/Duca04eSeaside.pdf), Ducasse, Lienhard, Renggli_
 
 As Seaside is written in Smalltalk it is based on a very powerful, fully object-oriented language and development environment. In addition to being able to use the tools provided by the environment, Seaside integrates them seamlessly with the web. This makes the platform a versatile and productive environment for web application development.
 
