@@ -1,4 +1,4 @@
-_From [Seaside - A Multiple Control Flow Web Application Framework](http://www.iam.unibe.ch/~scg/Archive/Papers/Duca04eSeaside.pdf), Ducasse, Lienhard, Renggli_
+_From [Seaside - A Multiple Control Flow Web Application Framework](http://scg.unibe.ch/archive/papers/Duca04eSeaside.pdf), Ducasse, Lienhard, Renggli_
 
 Most of today’s frameworks do not support debugging of web applications well. Most display the error and the line number in the web browser only, which makes it very inconvenient to find and fix bugs.
 
