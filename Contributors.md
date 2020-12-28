@@ -2,8 +2,7 @@ All lists are ordered by author initials.
 
 # Core Development Team
 
-* Julian Fitzell, jf
-* Nick Ager, NickAger
+* Johan Brichau, JohanBrichau
 * Philippe Marschall, pmm
 
 # Code Contributors
@@ -63,6 +62,8 @@ All lists are ordered by author initials.
 * Avi Bryant, avi, ab
 * Michel Bany, mb
 * Lukas Renggli, lr
+* Julian Fitzell, jf
+* Nick Ager, NickAger
 
 # Unknown Contributors
 
