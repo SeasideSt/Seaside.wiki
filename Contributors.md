@@ -5,6 +5,14 @@ All lists are ordered by author initials.
 * Johan Brichau, JohanBrichau
 * Philippe Marschall, pmm
 
+# Emeritus
+
+* Avi Bryant, avi, ab
+* Michel Bany, mb
+* Lukas Renggli, lr
+* Julian Fitzell, jf
+* Nick Ager, NickAger
+
 # Code Contributors
 
 * Adrian Kuhn, akuhn
@@ -56,14 +64,6 @@ All lists are ordered by author initials.
 * Samuel Morello, made the design and logo for this web page
 * Peter Macsadi, made the original Seaside logos
 * John Thornborrow, made the powered-by logos
-
-# Emeritus
-
-* Avi Bryant, avi, ab
-* Michel Bany, mb
-* Lukas Renggli, lr
-* Julian Fitzell, jf
-* Nick Ager, NickAger
 
 # Unknown Contributors
 
