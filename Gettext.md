@@ -1,3 +1,5 @@
+**Example code needs updating for version 3.4.8 -- until then, check out the GettextExample code.**
+
 # Introduction #
 
 [Gettext](http://www.gnu.org/software/gettext/) is a library for "translating" applications to multiple languages. Seaside-Gettext allows you to use gettext from Seaside applications.
