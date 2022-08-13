@@ -16,7 +16,6 @@ Some useful add-on libraries:
   * [Pier 3](http://source.lukas-renggli.ch/pier3/) Version 3 of the powerful object-based content management system.
   * [Pier 3 addons](http://source.lukas-renggli.ch/pier3addons/) including Wysiwyg editing, Pier Admin - separate administration interface, Pier Admin setup - generate Pier sites from a set of templates
   * [PrismCodeDisplayer](https://github.com/DuneSt/PrismCodeDisplayer) is an implementation of Prism.js in Seaside
-  * [Seafox](http://seafox.seasidehosting.st) translate HTML into Seaside canvas methods, including a Firefox add-on.
   * [SSpec](http://www.squeaksource.com/SSpec.html) BDD testing framework
   * [STON](https://github.com/svenvc/ston) - Smalltalk Object Notation - JSON compatible notation for Smalltalk.
   * [TelescopeCytoscape](https://github.com/TelescopeSt/TelescopeCytoscape) is a connector to render Telescope visualization on web via Seaside 
