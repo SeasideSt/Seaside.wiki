@@ -10,7 +10,7 @@ Some useful add-on libraries:
   * [MaterialDesignLite](https://github.com/DuneSt/MaterialDesignLite) binds the google's Material Design Lite project to Seaside and builds widgets on top of Material Design 
   * [MongoDB](http://www.mongodb.org) - [driver](http://squeaksource.com/MongoTalk/) and [mapper](http://smalltalkhub.com/#!/~estebanlm/Voyage).
   * [mock objects](http://www.squeaksource.com/Mocketry.html) framework with SSpec functionality
-  * [OAuth](http://blog.doit.st/2011/02/15/cloudforksso-openid-and-oauth-support-for-smalltalk/) support - [documentation](http://blog.doit.st/2011/02/15/cloudforksso-openid-and-oauth-support-for-smalltalk/) and [repository](http://www.squeaksource.com/Cloudfork/).
+  * [OAuth](http://blog.doit.st/2011/02/15/cloudforksso-openid-and-oauth-support-for-smalltalk/) support - [documentation]
   * [PDF](http://www.seaside.st/documentation/pdfs) generation.
   * [[Persistence|Persistence]] data from your Seaside applications.
   * [Pier 3](http://source.lukas-renggli.ch/pier3/) Version 3 of the powerful object-based content management system.
