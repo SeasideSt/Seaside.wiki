@@ -1,6 +1,7 @@
 Some useful add-on libraries:
   * [AJP](http://www.squeaksource.com/ajp.html) connector for Seaside. Efficient communications between front end servers (Apache, Nginx) to backend Seaside instances.
   * [ChartJs](https://github.com/DuneSt/ChartJs) is a Seaside binding for ChartJS
+  * [Seaside Opengraph](https://github.com/eMaringolo/seaside-opengraph)
   * [Gemstone Seaside](https://gemtalksystems.com/small-business/gsdevkit/) a professional, supported [OODB](http://en.wikipedia.org/wiki/Object_database) for Smalltalk.
   * [Gettext](Gettext) How to localize Seaside applications using gettext.
   * [Heimdall](https://github.com/DuneSt/Heimdall) is a login identification system directly usable for seaside.
