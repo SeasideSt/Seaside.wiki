@@ -1,4 +1,8 @@
+The Ajaxification script replaces full page request with AJAX requests and replace the entire document body. The script registers a click handler on the body of the DOM tree. It checks if the clicked element is an anchor or within one. Then the anchor node is asked for its URL element.href and an Ajax request is instantiated. The last step of the event handler stops the event processing, so that the default action of the web browser is vetoed. Finally the handler extracts the body and head from the response and injects it into the current DOM tree.
 
+That’s all that is needed to turn any Seaside application into a full blown Ajax application. People might argue that we are cheating here: we are still doing a full request, we just do it asynchronously in the background using `XMLHttpRequest`. This gives only a marginal speed improvement (the same amount of data is transfered), but looks much smoother than doing a full request. For example, the page does not scroll to the top and is replaced without the usual flickering a full request does. Best of it, the script works well, even if you have other manually crafted Ajax actions in your code. Furthermore it supports the use of `#call:` and `#answer:`, something that was not easily possible before.
+
+The script preserves the ability to use the back button of the web browser by using `window.history.pushState`.
 
 ## FAQ
 
@@ -12,9 +16,6 @@ Yes, the script centralizes and automatizes these re-draws.
 ### Do I have to remove manually crafted Ajax actions?
 No, the script assigns a click handler to the body of the document only. This means it is only triggered when the user clicks on a traditional link. Other click handlers in the document continue to work as is.
 
-### That back button comment sounds just too intriguing. Is it really that easy?
-
-The idea is to put the _k part of the Seaside URL into the fragment of the URL.
 
 ### Is there any way to force some actions to actually do a traditional full-page refresh?
 
