@@ -52,6 +52,7 @@ Documentation
  * [[The Render Tree|The-Render-Tree]]
  * [[PDF Generation|PDF-Generation]]
  * [[Long-Term Issues|Long-Term-Issues]]
+ * [[Ajaxification]]
  * [[Big Issues|Big-Issues]]
 
 Sprints
