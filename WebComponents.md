@@ -6,10 +6,10 @@ The Seaside WebComponents allows Seaside components to be embedded in non-Seasid
 If you want to use WebComponents in Seaside Applications. For this Seaside offers support for the `<template>` and `<slot>` elements as well as the `slot` attribute.
 
 ```st
-(html tag: 'sl-alert)
+(html tag: 'sl-alert')
   attributeAt: 'open' put: true;
   with [
-    (html tag: 'sl-icon)
+    (html tag: 'sl-icon')
       slot: 'icon';
       attributeAt: 'name' put: 'info-circle'.
     html text: 'This is a standard alert. You can customize its content and even the icon.' ]
