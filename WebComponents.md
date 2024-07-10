@@ -44,6 +44,13 @@ As embedded components have to `<head>` `#updateRoot:` can not be used to includ
 
 The `Seaside-WebComponents-Examples` package shows you how can put all these things together.
 
+## Limitations
+
+As Seaside is no longer in full control of the page and therefore the page the following limitations apply:
+
+1. the back button is not supported
+1. reloading the page will cause all the state to get lost
+
 # Web Components in Seaside Applications
 
 If you want to embed Web Components in Seaside applications we offer support for the `<template>` and `<slot>` elements as well as the `slot` attribute. You can then use the Canvas API to render the custom markup the specific component requires.
