@@ -22,7 +22,7 @@ The `url` attribute of the `<wa-component>` tag needs to point a Seaside applica
 
 ## Sessions
 
-We recommend you use the default `WAQueryFieldHandlerTrackingStrategy` session tracking strategy. This way every component will get its own session. As the components are embedded the user will not see the session key in the URL.
+We recommend you use the default `WAQueryFieldHandlerTrackingStrategy` session tracking strategy. This way every Web Component will get its own session. As the components are embedded the user will not see the session key in the URL.
 
 ## Page Refreshes
 
