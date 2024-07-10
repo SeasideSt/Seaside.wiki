@@ -1,5 +1,7 @@
 The Seaside WebComponents allows Seaside components to be embedded in non-Seaside web pages or web applications using [Web Components](https://developer.mozilla.org/en-US/docs/Web/API/Web_components).
 
+To use a Seaside Web Component a web pages or web application needs to include the JavaScript library from `WAWebComponentsLibrary >> #seasideWebComponentsJs` and then use the `<wa-component>` tag.
+
 ```html
 <html>
   <head>
@@ -8,11 +10,13 @@ The Seaside WebComponents allows Seaside components to be embedded in non-Seasid
   </head>
   <body>
     <!-- -->
-    <seaside-component url="/examples/headless-counter">Loading...</seaside-component>
+    <wa-component url="/examples/headless-counter">Loading...</wa-component>
     <!-- -->
   </body>
 </html>
 ```
+
+The `url` attribute of the `<wa-component>` tag needs to point a Seaside application that only renders the HTML of a component without any `<html>`, `<hread>` or `<body>` elements. To achieve this the application can use `WAFragmentRenderPhaseContinuation`.
 
 ## Sessions
 
