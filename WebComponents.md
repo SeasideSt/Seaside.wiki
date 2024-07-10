@@ -24,7 +24,7 @@ When an embeded component does a full page refresh a full page refresh of the co
 
 ## Ajaxification
 
-Per default no ajaxification will happen so you have to make sure your component does not perform full page requests.
+Per default no [[ajaxification|Ajaxification]] will happen so you have to make sure your component does not perform full page requests.
 
 You can opt in to ajaxification using
 
