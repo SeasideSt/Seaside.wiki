@@ -20,7 +20,7 @@ We recommend you use the default `WAQueryFieldHandlerTrackingStrategy` session t
 
 ## Page Refreshes
 
-When an embeded component does a full page refresh a full page refresh of the containing page will result. If this is not wanted then the component needs to use Ajax or opt-in to ajaxification.
+When an embeded component does a full page refresh a full page refresh of the containing page will result. If this is not wanted then the component needs to use Ajax or opt-in to [[ajaxification|Ajaxification]].
 
 ## Ajaxification
 
