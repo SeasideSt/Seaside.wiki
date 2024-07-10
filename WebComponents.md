@@ -30,13 +30,17 @@ When an embeded component does a full page refresh a full page refresh of the co
 
 ## Ajaxification
 
-Per default no [[ajaxification|Ajaxification]] will happen so you have to make sure your component does not perform full page requests.
+Per default no [[ajaxification|Ajaxification]] will happen for embedded components so you have to make sure your component does not perform full page requests.
 
 You can opt in to ajaxification using `ajaxify="true"`
 
 ```html
 <seaside-component url="/examples/headless-counter" ajaxify="true">Loading...</seaside-component>
 ```
+
+## Styles and Scripts
+
+As embedded components have to `<head>` `#updateRoot:` can not be used to include styles or scripts. Instead they have to be put inline.
 
 The `Seaside-WebComponents-Examples` package shows you how can put all these things together.
 
