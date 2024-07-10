@@ -10,7 +10,7 @@ If you want to use WebComponents in Seaside Applications. For this Seaside offer
   attributeAt: 'open' put: true;
   with [
     (html tag: 'sl-icon)
-      slot: 'icon'
+      slot: 'icon';
       attributeAt: 'name' put: 'info-circle.
     html text: 'This is a standard alert. You can customize its content and even the icon.' ]
 ```
