@@ -3,7 +3,7 @@ The Seaside WebComponents allows Seaside components to be embedded in non-Seasid
 
 # WebComponents in Seaside Applications
 
-If you want to use WebComponents in Seaside Applications. For this Seaside offers support for the `<template>` and `<slot>` elements as well as the `slot` attribute.
+If you want to use WebComponents in Seaside Applications. For this Seaside offers support for the `<template>` and `<slot>` elements as well as the `slot` attribute. You can then use the Canvas API to render the custom markup the specific component requires.
 
 ```st
 (html tag: 'sl-alert')
