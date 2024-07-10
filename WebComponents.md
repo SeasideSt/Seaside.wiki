@@ -18,7 +18,7 @@ To use a Seaside Web Component a web page or web application needs to include th
 </html>
 ```
 
-The `url` attribute of the `<wa-component>` tag needs to point a Seaside application that only renders the HTML of a component without any `<html>`, `<hread>` or `<body>` elements. To achieve this the application can use `WAFragmentRenderPhaseContinuation`.
+The `url` attribute of the `<wa-component>` tag needs to point a Seaside application that only renders the HTML of a component without any `<html>`, `<head>` or `<body>` elements. To achieve this the application can use `WAFragmentRenderPhaseContinuation`.
 
 ## Sessions
 
