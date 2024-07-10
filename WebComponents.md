@@ -30,7 +30,7 @@ When an embeded component does a full page refresh a full page refresh of the co
 
 Per default no [[ajaxification|Ajaxification]] will happen so you have to make sure your component does not perform full page requests.
 
-You can opt in to ajaxification using
+You can opt in to ajaxification using `ajaxify="true"`
 
 ```html
 <seaside-component url="/examples/headless-counter" ajaxify="true">Loading...</seaside-component>
@@ -38,7 +38,7 @@ You can opt in to ajaxification using
 
 # WebComponents in Seaside Applications
 
-If you want to use WebComponents in Seaside Applications. For this Seaside offers support for the `<template>` and `<slot>` elements as well as the `slot` attribute. You can then use the Canvas API to render the custom markup the specific component requires.
+If you want to embed Web Components in Seaside applications we offer support for the `<template>` and `<slot>` elements as well as the `slot` attribute. You can then use the Canvas API to render the custom markup the specific component requires.
 
 ```st
 (html tag: 'sl-alert')
