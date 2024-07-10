@@ -53,6 +53,7 @@ Documentation
  * [[PDF Generation|PDF-Generation]]
  * [[Long-Term Issues|Long-Term-Issues]]
  * [[Ajaxification]]
+ * [[] WebComponents|Web Components]
  * [[Big Issues|Big-Issues]]
 
 Sprints
