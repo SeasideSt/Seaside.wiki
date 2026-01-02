@@ -19,6 +19,7 @@ Here is a complete list of Metacello groups you can use, with a small descriptio
 * **Filesystem**: Support for `WAFilelibrary` functionality on disk instead of via the image (i.e. `WAExternalFileLibrary`)
 * **Seaside-ExternalFileUpload**: Support for large file uploads, off-loaded to Nginx (http://jbrichau.github.io/blog/large-file-upload-in-seaside)
 * **Gettext**: i18n solution for Seaside apps (https://www.gnu.org/software/gettext/)
+* **Websocket**: Websocket support (Pharo only)
 * **Development**: Development tools
 * **Slime**: Lint rules 
 
