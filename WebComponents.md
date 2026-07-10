@@ -24,6 +24,12 @@ The `url` attribute of the `<wa-component>` tag needs to point a Seaside applica
 
 We recommend you use the default `WAQueryFieldHandlerTrackingStrategy` session tracking strategy. This way every Web Component will get its own session. As the components are embedded the user will not see the session key in the URL.
 
+If you do not want to support state snapshots and the back button you can use `WASingleContinuationSession` to have only a single state snapshot in memory.
+
+## Continuations
+
+The `WAFragmentRenderPhaseContinuation` renders a component without `<head>` or `<body>`. The `WAWebComponentActionContinuation` is optimized for cases where no back button is supported and full page reloads result in a new page.
+
 ## Page Refreshes
 
 When an embeded component does a full page refresh a full page refresh of the containing page will result. If this is not wanted then the component needs to use Ajax or opt-in to [[ajaxification|Ajaxification]].
