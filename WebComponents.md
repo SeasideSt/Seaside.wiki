@@ -46,7 +46,7 @@ You can opt in to ajaxification using `ajaxify="true"`
 
 ## Styles and Scripts
 
-As embedded components have to `<head>` `#updateRoot:` can not be used to include styles or scripts. Instead they have to be put inline.
+As embedded components have no `<head>` `#updateRoot:` can not be used to include styles or scripts. Instead they have to be put inline.
 
 The `Seaside-WebComponents-Examples` package shows you how can put all these things together.
 
